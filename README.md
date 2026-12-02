@@ -22,6 +22,8 @@ Install the peer dependencies listed in `package.json` (npm does it automaticall
 import { Button } from 'formula-ui/ui/button'
 import { PageHeader, Panel, EditorPanel } from 'formula-ui/layout'
 import { cn } from 'formula-ui/utils'
+import { AppShell, type NavItem } from 'formula-ui/shell'   // sidebar + tabs + phone bar (needs react-router-dom)
+import { Inline, NumInline } from 'formula-ui/controls'   // inline editing
 ```
 
 The heading font RF Dewi Expanded is licensed and is not in this repo; each app ships its own files.
